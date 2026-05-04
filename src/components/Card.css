@@ -1,0 +1,85 @@
+:root {
+    --dc-blue: #0078f2;
+    --dc-dark-blue: #05162d;
+    --dc-black: #000000;
+    --dc-white: #ffffff;
+    --dc-gray: #f2f2f2;
+}
+
+.dc-card-container {
+    background-color: var(--dc-white);
+    border: 1px solid #e1e1e1;
+    width: 1000px;
+    font-family: 'Roboto', 'Arial Black', sans-serif;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.dc-card-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-bottom: 5px solid var(--dc-blue);
+}
+
+/* Header com o Título */
+.dc-card-header {
+    background-color: var(--dc-dark-blue);
+    color: var(--dc-white);
+    padding: 15px;
+    text-transform: uppercase;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); /* Corte diagonal moderno */
+}
+
+/* Imagem e Conteúdo */
+.dc-card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.dc-card-img {
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.3));
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+/* Botões Estilo DC */
+.dc-card-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: var(--dc-gray);
+}
+
+.btn-dc {
+    padding: 10px 20px;
+    border: none;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background 0.2s;
+}
+
+.btn-dc.primary {
+    background-color: var(--dc-blue);
+    color: white;
+}
+
+.btn-dc.primary:hover {
+    background-color: #0056ad;
+}
+
+.btn-dc.secondary {
+    background-color: transparent;
+    color: var(--dc-dark-blue);
+    border: 2px solid var(--dc-dark-blue);
+}
+
+.btn-dc.secondary:hover {
+    background-color: var(--dc-dark-blue);
+    color: white;
+}

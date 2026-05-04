@@ -1,0 +1,43 @@
+/* Estilo base para todos os botões */
+.btn-dc-base {
+    padding: 12px 24px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    outline: none;
+}
+
+/* Variante Azul (Action) */
+.primary {
+    background-color: #0078f2;
+    color: white;
+    box-shadow: 0 4px 0 #0056ad; /* Efeito de profundidade */
+}
+
+.primary:hover {
+    background-color: #0084ff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #0056ad;
+}
+
+.primary:active {
+    transform: translateY(2px);
+    box-shadow: 0 0 0 #0056ad;
+}
+
+/* Variante Outline (Subtle) */
+.secondary {
+    background-color: transparent;
+    color: #05162d;
+    border: 2px solid #05162d;
+}
+
+.secondary:hover {
+    background-color: #05162d;
+    color: white;
+}

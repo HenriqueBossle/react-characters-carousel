@@ -1,0 +1,58 @@
+/* Container do Details */
+.dc-details-container {
+    margin-top: 15px;
+    border-top: 2px solid var(--dc-gray);
+    text-align: left;
+}
+
+/* Botão de Toggle */
+.dc-details-btn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 12px 0;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: var(--dc-dark-blue);
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.dc-details-btn:hover {
+    color: var(--dc-blue);
+}
+
+.dc-details-btn.active {
+    color: var(--dc-blue);
+    border-bottom: 1px solid var(--dc-blue);
+}
+
+/* Conteúdo Expansível */
+.dc-details-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+    background-color: #f9f9f9;
+}
+
+.dc-details-content.show {
+    max-height: 200px; /* Ajuste conforme o tamanho do texto */
+    padding: 15px 0;
+}
+
+.dc-details-content p {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #444;
+}
+
+.dc-arrow {
+    font-size: 0.7rem;
+    transition: transform 0.3s ease;
+}

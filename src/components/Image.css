@@ -1,0 +1,36 @@
+/* Container da Imagem para criar profundidade */
+.dc-image-wrapper {
+    position: relative;
+    padding: 10px;
+    margin-bottom: 20px;
+    background: radial-gradient(circle, #ffffff 0%, #e0e0e0 100%);
+    border: 2px solid var(--dc-black);
+    box-shadow: 8px 8px 0px var(--dc-black); /* Sombra sólida estilo HQ */
+    overflow: hidden;
+}
+
+.dc-card-img {
+    display: block;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    filter: contrast(1.1) brightness(1.05); /* Toque editorial */
+}
+
+/* Efeito ao passar o mouse no card pai */
+.dc-card-container:hover .dc-card-img {
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* Overlay de brilho estilo "foil" (opcional) */
+.dc-image-wrapper::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+    transform: rotate(45deg);
+    pointer-events: none;
+}

@@ -1,0 +1,51 @@
+/* App.css */
+
+/* Reset básico e importação de fonte impactante */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap');
+
+:root {
+  --bg-color: #0a0a0a;
+  --accent-color: #0078f2; /* Azul DC */
+  --grid-color: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  /* Textura de 'HQ' ao fundo usando gradiente para simular pontos/retícula */
+  background-image: radial-gradient(var(--grid-color) 1px, transparent 1px);
+  background-size: 20px 20px;
+  font-family: 'Oswald', sans-serif;
+  color: white;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+/* Container de Carregamento */
+p {
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; color: var(--accent-color); }
+  100% { opacity: 0.5; }
+}
+
+/* Ajustes para Responsividade */
+@media (max-width: 480px) {
+  #root {
+    padding: 20px;
+    align-items: flex-start; /* Melhor para telas pequenas */
+  }
+}
